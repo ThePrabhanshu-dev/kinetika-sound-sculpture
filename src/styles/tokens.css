@@ -1,0 +1,39 @@
+:root {
+  /* Studio Cyclorama & Surfaces */
+  --bg-studio: #0D0E10;
+  --bg-cyclorama: #16181C;
+  --surface-rail: rgba(14, 16, 19, 0.8);
+  --surface-dock: rgba(14, 16, 19, 0.88);
+  --surface-elevated: rgba(22, 25, 30, 0.94);
+
+  /* Ink & Architectural Hairlines */
+  --ink-primary: #EAE6DF;
+  --ink-secondary: rgba(234, 230, 223, 0.62);
+  --ink-muted: rgba(234, 230, 223, 0.36);
+  --rule-hairline: rgba(234, 230, 223, 0.13);
+  --rule-strong: rgba(234, 230, 223, 0.28);
+
+  /* Material Telemetry Signals */
+  --sig-brass: #D4A95B;
+  --sig-steel: #9EA6B0;
+  --sig-glass: #9CD0E6;
+  --sig-ceramic: #E6E1D6;
+  --sig-rubber: #7B746E;
+  --sig-vermilion: #E04A2A;
+  --sig-live: #6FA37F;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Timing */
+  --ease-mechanical: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-detent: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Fixed layout metrics */
+  --topbar-h: 52px;
+  --status-h: 30px;
+  --inspector-w: 300px;
+  color-scheme: dark;
+}
